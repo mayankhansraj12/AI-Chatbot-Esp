@@ -1,6 +1,6 @@
 ---
 
-# 🧠 AI Content Writing Plateform
+# 🧠 AI Content Writing Platform
 
 A **AI-powered application** built for **specialized content creation**, featuring real-time AI chat, streaming responses, dynamic AI agents, and live web search integration.
 
